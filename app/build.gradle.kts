@@ -7,7 +7,7 @@ plugins {
 android {
     compileSdk = 34
     defaultConfig {
-        applicationId = "com.example.skynet"
+        applicationId "com.assistent.skynetapp"
         minSdk = 23
         targetSdk = 34
         versionCode = 1
@@ -20,7 +20,7 @@ android {
             signingConfig = signingConfigs.getByName("release")
         }
     }
-    namespace = "com.example.skynet"
+    namespace = "com.assistent.skynetapp"
     signingConfigs {
         create("release") {
             // Bitrise: set these environment variables in the app's Code Signing settings or in Workflow Env Vars
